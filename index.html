@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ResumeMint | Professional Resume Builder</title>
+<meta name="description" content="Create professional resume in 2 minutes with ResumeMint. Clean templates. PDF download.">
+<meta name="keywords" content="resume builder, CV maker, resume PDF">
+<meta name="author" content="ResumeMint">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+    <h1 class="logo">Resume<span>Mint</span></h1>
+    <button class="premium-btn" id="premiumToggle">Go Premium</button>
+</header>
+
+<section class="landing">
+    <h2>Create Professional Resume in 2 Minutes</h2>
+    <button class="cta" onclick="scrollToBuilder()">Create Resume Now</button>
+    <div class="features">
+        <div>⚡ Fast</div>
+        <div>📄 Free Templates</div>
+        <div>⬇ PDF Download</div>
+    </div>
+</section>
+
+<section class="builder" id="builder">
+    <div class="form-section">
+        <input placeholder="Full Name" id="name">
+        <input placeholder="Email" id="email">
+        <input placeholder="Phone" id="phone">
+        <input placeholder="Address" id="address">
+        <textarea placeholder="Career Objective" id="objective"></textarea>
+
+        <h3>Education</h3>
+        <input placeholder="Degree" id="degree">
+        <input placeholder="Institute" id="institute">
+        <input placeholder="Year" id="year">
+
+        <h3>Skills</h3>
+        <input placeholder="Comma separated skills" id="skills">
+
+        <h3>Experience</h3>
+        <input placeholder="Company" id="company">
+        <input placeholder="Role" id="role">
+        <input placeholder="Duration" id="duration">
+        <textarea placeholder="Description" id="expdesc"></textarea>
+
+        <h3>LinkedIn / Portfolio</h3>
+        <input placeholder="Profile Link" id="linkedin">
+
+        <h3>Select Template</h3>
+        <select id="templateSelect">
+            <option value="classic">Classic Professional</option>
+            <option value="modern">Modern Clean</option>
+            <option value="minimal">Minimal Elegant</option>
+        </select>
+
+        <button onclick="generateAI()">✨ Improve With AI</button>
+        <button onclick="downloadPDF()">Download Resume PDF</button>
+    </div>
+
+    <div class="preview-section">
+        <div id="resumePreview" class="classic">
+            <h2 id="pname">Your Name</h2>
+            <p id="pcontact"></p>
+            <hr>
+            <h3>Objective</h3>
+            <p id="pobjective"></p>
+            <h3>Education</h3>
+            <p id="peducation"></p>
+            <h3>Skills</h3>
+            <p id="pskills"></p>
+            <h3>Experience</h3>
+            <p id="pexperience"></p>
+            <p id="plinkedin"></p>
+            <div class="watermark">Created with ResumeMint</div>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>About | Contact | Privacy Policy | Terms</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
